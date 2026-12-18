@@ -10,3 +10,7 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+La portada muestra una tarjeta por partido con la fecha, los equipos y el resultado;
+identifica al ganador, los empates y los partidos pendientes. Para comprobarlo,
+ejecutá `npm run dev` y abrí la dirección indicada en la terminal.
