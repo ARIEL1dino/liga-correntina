@@ -1,0 +1,7 @@
+# Revisión: resultados y partidos
+- **HU-1 cumplida:** `e2e/partidos.e2e.test.ts` carga y consulta un resultado mediante HTTP real.
+- **CA-1 cumplido:** `CA-1` verifica respuesta y estado. **CA-2 incompleto:** `CA-2` cubre el mismo marcador y el cuerpo excesivo, ahora con 400 JSON; un POST con `Content-Type: application/json; charset=iso-8859-1` o `Content-Encoding: unsupported` devuelve 500 genérico para una entrada inválida, sin test para esos casos.
+- **CA-3 cumplido:** `CA-3` comprueba local, visitante, pendientes, vacío y desempate por ID. **CA-4 cumplido:** `CA-4` cubre los errores y el escape `%ZZ`, ahora con 400 JSON.
+- **Proceso:** T1–T5 están marcadas. T3 documenta aprobación humana del HTTP 400 para cuerpos excesivos el 17-12-2026, pero no acredita la prueba humana completa ni que el OK precediera a la escritura del E2E; tampoco hay evidencia verificable del rojo de T1.
+- **Estándares pendientes:** `CA-2`, `CA-3` y `CA-4` agrupan varios comportamientos en un mismo test; el catálogo preexistente contiene nombres de equipos reales. Se reemplazaron los valores mágicos señalados. No se identificó código exclusivo para tests ni cambios funcionales fuera de la spec.
+- **Verificación:** `npm.cmd test` pasó (5 tests), `npm.cmd run e2e` pasó (2 tests) y `npm.cmd run typecheck` pasó. **Conclusión: no aprobada** por el 500 ante solicitudes inválidas y los incumplimientos de pruebas y datos; la secuencia de T3 queda sin acreditar.
