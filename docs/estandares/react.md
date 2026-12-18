@@ -48,3 +48,23 @@ src/
 - Vitest + Testing Library. Se busca por rol/label (`getByRole`), no por clase CSS.
 - E2E con Playwright en `e2e/`.
 - Comandos: `npm test`, `npm run e2e`.
+
+## Diseño y experiencia de usuario
+
+- Utilizar diseños responsivos para dispositivos móviles y escritorio.
+- Mantener una apariencia visual limpia, moderna y consistente.
+- No utilizar únicamente colores para comunicar información importante.
+- Utilizar HTML semántico y garantizar la accesibilidad.
+
+## Calidad del código
+
+- Priorizar componentes reutilizables y fáciles de mantener.
+- Evitar la duplicación de lógica.
+- Preferir el renderizado condicional simple.
+- Evitar estados innecesarios.
+
+## Calidad de las pruebas
+
+- Verificar el comportamiento visible para el usuario.
+- Contemplar los casos límite definidos en la especificación.
+- Evitar pruebas dependientes de detalles internos de implementación.
